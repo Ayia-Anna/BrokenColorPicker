@@ -1,0 +1,24 @@
+Broken Color Picker
+===================
+
+A Krita docker for picking hue variants without losing the structure of a
+painting's light and shadow. The horizontal axis cycles through every hue.
+The top edge matches the reference color's perceptual lightness; the bottom
+edge matches its chroma where sRGB allows. Drag to preview, then release to
+set the foreground color.
+
+Installation
+------------
+
+1. Download BrokenColorPicker.zip from the repository root.
+2. In Krita, select Tools > Scripts > Import Python Plugin from File.
+3. Restart Krita and enable Broken Color Picker in Settings > Configure Krita
+   > Python Plugin Manager.
+4. Restart Krita again and open the plugin's docker under Settings > Dockers.
+
+See broken_color_picker/manual.html for the Chinese manual.
+
+License
+-------
+
+GNU General Public License, version 3 only (GPL-3.0-only). See LICENSE.

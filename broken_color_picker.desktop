@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=broken_color_picker
+X-Python-2-Compatible=false
+X-Krita-Manual=manual.html
+Name=藏色环 (Broken Color Picker)
+Comment=横向浏览完整色相，纵向在等感知明度和等感知彩度之间选色
